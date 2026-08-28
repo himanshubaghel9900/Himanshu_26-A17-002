@@ -1,1 +1,12 @@
-hello this is my first github repository
+hello this is my first github repository,
+i learned about git and github basics and commands like,
+push,
+pull,
+add,
+commit,
+status,
+ls,
+cd,
+mkdir,
+touch,
+clone
