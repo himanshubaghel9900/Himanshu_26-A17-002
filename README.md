@@ -1,4 +1,5 @@
-                                  ****Autonomous Ground Vehicle (UGV) Software Recruitment Project****
+**Autonomous Ground Vehicle (UGV) Software Recruitment Project**
+
 
 This repository contains solutions developed for the DELTECH UGV-DTU Software Department Final Round. The project focuses on core computer vision, path planning, and robotics algorithms applied to autonomous vehicles using Python, OpenCV, NumPy, and ROS 2.
 
