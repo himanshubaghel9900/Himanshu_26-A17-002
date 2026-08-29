@@ -12,7 +12,7 @@ Task 2: Lane Detection — Color masking, edge detection (Canny), and drivable r
 
 Task 3: Obstacle & Pothole Detection — Blob detection and bounding-box spatial localization with bounding boxes and coordinates.
 
-Task 4: Aerial Path Planning — Global path generation ($A^$ / $RRT^$ / Checkpoint method) avoiding dynamic obstacles on track images.
+Task 4: Aerial Path Planning — Global path generation avoiding dynamic obstacles on track images.
 
 Task 5: ROS 2 System Architecture (Bonus) — Custom publisher/subscriber nodes and service-client communication implementations.
 
