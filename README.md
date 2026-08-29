@@ -1,10 +1,10 @@
-Autonomous Ground Vehicle (UGV) Software Recruitment Project
+**Autonomous Ground Vehicle (UGV) Software Recruitment Project**
 
 This repository contains solutions developed for the DELTECH UGV-DTU Software Department Final Round. The project focuses on core computer vision, path planning, and robotics algorithms applied to autonomous vehicles using Python, OpenCV, NumPy, and ROS 2.
 
 
 .
-📌 Tasks & Implementations Overview
+**📌 Tasks & Implementations Overview**
 
 Task 1: GitHub & Command Line Setup — Repository structuring, Git version control, and Linux terminal operations.
 
@@ -21,7 +21,7 @@ Task 5: ROS 2 System Architecture (Bonus) — Custom publisher/subscriber nodes 
 
 
 
-Logbook.
+**Logbook.**
 
 25 August 2026,
 Today for first time I worked on github, I made my first repository named as Himanshu_26-A17-002.
