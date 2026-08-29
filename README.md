@@ -1,3 +1,37 @@
+Autonomous Ground Vehicle (UGV) Software Recruitment Project
+
+This repository contains solutions developed for the DELTECH UGV-DTU Software Department Final Round. The project focuses on core computer vision, path planning, and robotics algorithms applied to autonomous vehicles using Python, OpenCV, NumPy, and ROS 2.
+
+📁 Repository Structure
+
+├── Task-1(Git_Basics)/
+│   ├── main.py
+│   ├── input_images/
+│   └── output_images/
+├── Task-2(Lane_detection)/
+│   ├── lane_detection.py
+│   ├── input_images/
+│   └── output_images/
+├── Task-3(Obstacle_Pothole_Detection)/
+│   ├── main.py
+│   ├── input_images/
+│   └── output_images/
+├── Task-4(Aerial_Path_Planning)/
+│   ├── aerialdetection.py
+│   ├── input_images/
+│   └── output_images/
+├── Task_5_ROS2_Basics/  [BONUS]
+│   ├── main.py
+│   ├── input_images/
+│   └── output_images/
+└── README.md
+
+
+
+
+
+Logbook.
+
 25 August 2026,
 Today for first time I worked on github, I made my first repository named as Himanshu_26-A17-002.
 Because it is my first time working on any project so i downloaded git, python and vscode in my system along with opencv.
