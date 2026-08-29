@@ -1,4 +1,4 @@
-**Autonomous Ground Vehicle (UGV) Software Recruitment Project**
+                                  ****Autonomous Ground Vehicle (UGV) Software Recruitment Project****
 
 This repository contains solutions developed for the DELTECH UGV-DTU Software Department Final Round. The project focuses on core computer vision, path planning, and robotics algorithms applied to autonomous vehicles using Python, OpenCV, NumPy, and ROS 2.
 
@@ -86,3 +86,10 @@ I tried so many codes still it was not correct and i was not able to finish my w
 I finished my reamining work of task4.
 
 Then I moved towards task5.
+I downloaded ubuntu24.04 and run some commands in it like sudo update, sudo upgrade, source , cd etc. 
+
+Then I wrote some codes for publisher, subscriber, setup, client and after some checking I finished it.
+
+Problems I faced was learning and understanding commands, so many errors occured while i was giving commands, sometimes terminal was not working properly and it was all too confusing.
+
+**Overall it was a great experience in the end. I learned so many things related to coding, Robotics and Github. This is my first project related to robotics so code and output are not perfect and I used AI too to help me with project. It was frustrating and confusing but i had fun too, when code was working without error that was a different level of happiness.**
